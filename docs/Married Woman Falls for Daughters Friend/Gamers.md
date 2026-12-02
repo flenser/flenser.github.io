@@ -41,7 +41,7 @@ Kai was a cunning child. A dishonest child, trying to use an adult's sympathy as
 “...Honestly, you really are something.”\
 Kai was a catlike girl. Whenever I tried to approach her, she would immediately retreat, and yet, on a whim, she'd come tumbling into my arms like this, seeking affection. No matter how much I might have wanted to, I simply couldn't brush her away.\
 Because I didn't dislike cats.\
-“Don't go asking a middle-schooler for a selfie of some old woman…”\
+“As a middle-schooler don't go asking for a selfie of some old woman…”\
 I'd never taken a selfie before, so I had no idea how to go about it. Was I supposed to take it from some sort of upward angle?\
 First things first, I needed to put on some make-up. It was my day off, so I'd barely done anything with my appearance.\
 *Give me ten minutes.*\
