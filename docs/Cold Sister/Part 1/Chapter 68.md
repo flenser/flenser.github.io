@@ -55,24 +55,3 @@ But that sense of transgression did not act as a brake. If anything, it made us 
 The fireworks festival was already over. And yet we continued to exchange deep, sweet kisses, again and again.
 
 And so the afterglow of the fireworks was gradually painted over by pleasure bursting like sparks.
-
-### **Translator's notes**
-
-- **寂寥感:** A feeling of desolation or emptiness. This is more than simple disappointment at the end of a kiss. Ai experiences the separation itself as a loss, after being so completely absorbed in Ren.\
-- **口内を蹂躙する:** Literally, to “ravage” or “overrun” the inside of Ren's mouth. The original is deliberately forceful, and I've retained that intensity. It marks a shift from the gentler kisses of earlier chapters.\
-- **銀橋:** Literally, a “silver bridge”. The image describes the strand of saliva connecting their tongues. It has a deliberately transgressive, almost dizzying quality.\
-- **火花のように弾ける快楽:** “Pleasure bursting like sparks” echoes the fireworks imagery, but relocates the spectacle from the sky to the sensations of the two characters.
-
-### **Character and narrative observations**
-
-This chapter is almost entirely a continuation of the previous one, but its emotional emphasis shifts. In Chapter 67, Ai's possessiveness precipitated the abandonment of their date. Here, Ren makes a point of reassuring her that the lost festival doesn't matter: being acknowledged as Ai's lover means more to her than the fireworks.
-
-That reassurance is important because Ai's guilt is not simply about having spoiled the evening. She recognises the ugliness of the impulse that drove her, yet Ren receives the consequences as an expression of intimacy. The contrast between Ai's self-reproach and Ren's happiness is striking.
-
-Ren's response also reveals how much she values the explicit naming of their relationship. “You called me your lover” is what matters most. For someone who spent so long believing she had to suppress her feelings and keep Ai at a distance, that recognition is worth more than any carefully planned date.
-
-The physical intimacy develops in parallel. Previously, Ai's kisses were generally gentle, with Ren closing her eyes and waiting for her. Now Ai is more assertive, and Ren actively asks for more. The description of Ren's tongue following Ai's even after their lips separate is particularly revealing: Ren, who has struggled to initiate kisses, is now reluctant to let the contact end.
-
-The fireworks motif undergoes another transformation. In the previous chapter, their light entered the room while their sound was shut out. Here, even the afterglow is eventually overwritten by their physical sensations. The festival has ended, but the two of them continue their own private spectacle.
-
-There is, however, an increasingly noticeable imbalance in how the two sisters understand their possessiveness. Ren has long been comfortable expressing hers. Ai is only now discovering the intensity of her own, and seems almost frightened by it. Ren's reassurance makes it easier for Ai to surrender to that feeling, but it doesn't necessarily resolve the unease underneath it. That tension is becoming one of the more interesting threads in this new lovers' arc.
