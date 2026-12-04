@@ -3,7 +3,7 @@ title: My Sister, Who Is Cold Only to Me, Has Recently Started Acting Surprising
 author_ja: "無銘"
 author_romaji: "Mumei"
 has_children: true
-tags: ["slow burn", "high school", "taboo", "co-dependence", "suggestive", "ongoing"]
+tags: ["high energy", "high school", "taboo", "co-dependence", "yandere", "secret relationship", "siblings", "suggestive", "ongoing"]
 ---
 ## Original Title
 
