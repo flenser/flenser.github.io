@@ -4,7 +4,7 @@ layout: episode
 nav_order: 6
 parent: Sleeping Beauty and the Summer Vacation (Part Two)
 sequence: 139
-title: Episode One Hundred and Thirty-Nive
+title: Episode One Hundred and Thirty-Nine
 ---
 Episode One Hundred and Thirty-Nine
 
