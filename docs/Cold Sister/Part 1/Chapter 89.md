@@ -4,7 +4,7 @@ layout: episode
 nav_order: 89
 parent: Part 1
 sequence: 89
-title: Chapter 89 - You Are a Rather Tedious Person
+title: Chapter 89 - You Are a Rather Tedious Person - POV Tomoka
 ---
 ## Chapter 89 - You Are a Rather Tedious Person
 
