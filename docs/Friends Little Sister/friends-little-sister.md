@@ -3,7 +3,7 @@ title: "I Think I've Fallen for My Friend's Little Sister... Now What Do I Do?"
 author_ja: "恋みぞれ雨"
 author_romaji: "Koi Mizoreame"
 has_children: true
-tags: ["slow burn", "high school", "high energy", "comedy", "age gap", "fluffy", "safe", "ongoing"]
+tags: ["slow burn", "high school", "high energy", "comedy", "age gap", "fluffy", "safe", "complete"]
 ---
 ## Original Title
 
