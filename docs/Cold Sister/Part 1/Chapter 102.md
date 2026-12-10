@@ -117,20 +117,3 @@ After a while, once the crying had stopped, we, well, we began to chat about tri
 "Well, isn't it fine? Even if you don't make up with her because of that, I'm here anyway."
 
 At that sassy tone, at those words that were so incredibly candidly spoken by a Shimamoto-san who wasn't "righteous"... my heart was saved.
-
-***
-
-### Translator’s Notes:
-
-*   **The Paradox of "Correctness" (正しさ - Tadashisa):** A major theme in this chapter. Ai's "Righteousness" was a form of martyr-complex—using morality as an excuse to harbor her own ego. By acknowledging that she was "wrong" by trying to be a "good girl," she finally moves toward genuine empathy.\
-*   **Souji-sensei's "Curse":** While not fully explored in the snippets, it represents the internalisation of social norms. The fact that Shimamoto-san views this as a "precious memory" means she recognizes Ai's actions as an act of ultimate devotion to her friends, even if the motivation was complex.\
-*   **"Refined Beauty" (洗練された美しさ):** This term is used repeatedly to describe Ren. It highlights that despite her infantalized state, she possesses a sophisticated grace—an elegance that Ai (and the reader) feels compelled to protect.\
-*   **The "Good Child" Ideal:** In Japanese society, being a "good child" (いい子) involves suppressing one's own desires for the sake of family harmony. Ai's struggle with this shows her conflict between her desire to be a "perfect provider/parent" and the reality of her own selfish needs.
-
-### Literary/Character Analysis:
-
-*   **The Validation of the Martyr:** This is a pivotal turn in Ai's character arc. She was paralyzed by self-loathing, believing her Ai for Ren was "staining" and "incorrect." By having Shimamoto-san validate her as a person of integrity—someone who acted for the sake of others even when it was "wrong"—she is granted a path toward redemption.\
-*   **Theization of Ai and the "Good Child" Complex:** Ai's realization that she used her own feelings for "Rightness" as a weapon against Ai (the person/ideal) is the climax of her internal conflict. She recognizes that she was trying to be a "good child" by refusing to let her own desires for Ai take root.\
-*   **Humanizing theized Ai:** This chapter moves from "Radicalism" (escaping humanity/the world) to a communal human experience. By speaking with Shimamoto-san and being "saved" by her, Ai moves back into the social sphere.\
-*   **The Transition of Self:** When Shimamoto-san says "I was saved by your righteousness," it is a profound inversion. It means that Ai's commitment to "doing the right thing" for her friends, however flawed, was a noble act. It validates the *intention* behind the action over the purity of the motive.\
-*   **Symmetry of Suffering:** Shimamoto-san's line about her own heartbreak over the "success" of Ren and Ai's Ai highlights a shared human experience. It shows that even in a "sinful" relationship, there is no joy in the success of another's tragic spiral. It anchors them all as humans suffering together, rather than isolated monsters.
