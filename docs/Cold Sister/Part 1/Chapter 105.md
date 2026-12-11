@@ -24,7 +24,7 @@ Her voice was as level as ever, but her eyes wavered as she pleaded with me. She
 
 Oh, dear. I really couldn't refuse Ren when she wanted to be spoiled.
 
-“Then will you come and see me off at the platform?”
+“Then will you come and see me off at the platform?”\
 “...Mm.”
 
 When I asked, Ren nodded feebly and headed towards the ticket machine to buy a platform ticket.
@@ -55,8 +55,8 @@ The familiar scenery leading to the platform, the sound of the bells I knew so w
 
 It didn't take long to reach the platform of our little local station. The train I was taking was already waiting there. There was still a little time before departure.
 
-“Don't go yet, okay?”
-“Mm.”
+“Don't go yet, okay?”\
+“Mm.”\
 “Truthfully, I wish we could stay together forever…”
 
 I turned around and looked up at Ren, who was taller than me now. She was biting her lip, her head bowed. Her face looked as though she might burst into tears at any moment.
@@ -65,7 +65,7 @@ I turned around and looked up at Ren, who was taller than me now. She was biting
 
 With that, I rose onto my tiptoes and stroked Ren's head. I'd lost count of how many times we'd repeated this little exchange. I savoured the moment, knowing it would be quite some time before we could share it again. I stroked her gently, as though trying to soothe away her sadness.
 
-“Make sure you eat properly, all right?”
+“Make sure you eat properly, all right?”\
 “Mm… You mustn't oversleep in the mornings, either, Big Sis.”
 
 Ren's voice trembled ever so slightly as she said it.

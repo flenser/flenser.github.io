@@ -70,8 +70,7 @@ Even Ren, who was usually so composed, was unable to contain her excitement. She
 
 Hearing her voice, feeling the heat of her body, and breathing in the sweet scent that surrounded her despite being drenched in sweat, I found tears spilling naturally from my eyes.
 
-“I'm so glad… I'm so, so glad…”
-
+“I'm so glad… I'm so, so glad…” \
 “I owe it to you, Big Sis. It's because of you, who's supported me all this time, always by my side.”
 
 Ren whispered softly into my ear.
@@ -86,12 +85,9 @@ I said, stroking Ren's head. Rising onto my tiptoes, I praised my younger sister
 
 Ren bent down slightly, then asked me:
 
-“Were you watching only me?”
-
-“Mm. I couldn't see anyone but you.”
-
-“Have you fallen in love with me all over again?”
-
+“Were you watching only me?” \
+“Mm. I couldn't see anyone but you.” \
+“Have you fallen in love with me all over again?” \
 “Mm. But I don't even need to fall in love with you again. I've always loved you, Ren.”
 
 I whispered into her ear, returning the favour from earlier.
@@ -104,8 +100,7 @@ There, in the very centre of the court where such a fierce contest had just unfo
 
 ◇◇◇
 
-“Ladies and gentlemen, can you hear me? It's time for our heroine interview! Today's heroine is none other than Kawairen, who has excelled in both offence and defence!”
-
+“Ladies and gentlemen, can you hear me? It's time for our heroine interview! Today's heroine is none other than Kawairen, who has excelled in both offence and defence!” \
 “Thank you very much.”
 
 Where had all her earlier excitement gone? Ren had returned completely to her usual cool self, answering in her familiar flat tone.
@@ -122,8 +117,7 @@ Apparently, when Ren had been approached about giving the heroine interview, she
 
 Somehow, that outrageous demand of hers had been accepted. And so, despite not being a player myself, I'd ended up standing on the platform alongside Ren. The enormous screen in the stadium showed the two of us together. It was such an absurd sight that I could only stare in disbelief.
 
-“Today, we've made a special exception and invited Miss Kawairen's manager, her elder sister, to join us on stage. First of all, Miss Kawairen, what an outstanding performance!”
-
+“Today, we've made a special exception and invited Miss Kawairen's manager, her elder sister, to join us on stage. First of all, Miss Kawairen, what an outstanding performance!” \
 “Yes, thank you.”
 
 Ren answered brusquely.
@@ -132,8 +126,7 @@ Her response was so brief that it was practically an interviewer's worst nightma
 
 The interviewer gave a wry smile at Ren's usual behaviour before moving on to the next question.
 
-“Who would you most like to share this victory with?”
-
+“Who would you most like to share this victory with?” \
 “My teammates, my mother in the stands, and my friends. But more than anyone…”
 
 Ren began speaking rather more eloquently than usual, only to suddenly fall silent.
