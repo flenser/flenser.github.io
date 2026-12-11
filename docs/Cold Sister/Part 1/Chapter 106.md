@@ -4,9 +4,9 @@ layout: episode
 nav_order: 106
 parent: Part 1
 sequence: 106
-title: 'Final Chapter: Marriage'
+title: 'Final Chapter - Marriage'
 ---
-## Final Chapter: Marriage
+## Final Chapter - Marriage
 
 87–87.
 
