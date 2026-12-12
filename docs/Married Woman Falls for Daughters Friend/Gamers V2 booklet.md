@@ -10,6 +10,10 @@ title: "Gamers Exclusive Booklet: The Story of What Happened Before the Married 
 
 ## The Story of What Happened Before the Married Woman from a Happy Family Fell Head Over Heels for Her Daughter’s Friend
 
+An original short story by Hitoma Iruma
+
+---
+
 The last time I'd had a fever before this was, if I remembered correctly, when I was in fourth grade.\
 It was around the time when the room I'd been given had gradually, little by little, stopped feeling so spacious. That time, too, had been around the boundary between summer and autumn. The differences were that it hadn't been raining, and Maron had still been a little puppy.\
 As I lay on the futon spread out for me, Mum brought over an ice pillow wrapped in a towel.\
