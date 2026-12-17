@@ -87,6 +87,8 @@ As though words were unnecessary, she celebrated our reunion with kisses.\
 No, of course they’re necessary. Normally.\
 That was what I thought, but as my breathing grew weaker, I gradually gave up resisting.
 
+![Kissing](/assets/images/married-falling-v2-kissing.jpg)
+
 To cut straight to the conclusion.\
 On that day, the girl barely said a word. Instead, she relentlessly kept pressing her lips against mine. She had probably calculated that this would leave the strongest impression on me, making it impossible for me to forget her.\
 Kai wasn’t a child who couldn’t understand other people’s feelings. She was far more perceptive than that, far more intelligent.\

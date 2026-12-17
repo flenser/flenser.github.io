@@ -48,7 +48,10 @@ Then I glared at the girl beside me, who had been listening and laughing all alo
 “Kai, listen.”\
 “What is it, Mummy?”\
 “Let’s put ‘Mummy’ on hold. I understand that she’s the one who looked after you. And even now, she’s paying for your hotel, so… I know my own attitude towards her isn't exactly fair. But there’s no doubt she’s been teaching you nothing but rubbish. So stop believing everything adults tell you without question.”\
-“All right?”\
+“All right?”
+
+![Cheeks](/assets/images/married-falling-v2-cheek.jpg)
+
 I squeezed both her cheeks between my hands, trying to make her agree.\
 “Does that include what you say, Yuki-san?”\
 “You should listen to me.”\

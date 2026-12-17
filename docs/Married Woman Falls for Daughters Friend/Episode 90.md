@@ -50,7 +50,10 @@ Last Christmas had been wonderful. The only thing I regretted was missing the ch
 “I think you should tell someone how you feel without worrying about what anyone else thinks.”\
 That's what I do, after all. In fact, I don't merely refrain from holding back. I'm perfectly willing to push others aside.\
 I'm going to take all the affection that person gives her daughter for myself, too.\
-“F-Feelings... I mean, it's more like... I support her, or... she's someone I admire, and she's so close to me...”\
+“F-Feelings... I mean, it's more like... I support her, or... she's someone I admire, and she's so close to me...”
+
+![Shizuku](/assets/images/married-falling-v2-shizuku.jpg)
+
 “Hmm... Someone you admire, huh?”\
 What on earth was there to admire when you were leaving your own love unattended?\
 I couldn't understand the feeling. Rather than admiring something beautiful from afar, I wanted to take it into my hands.\

@@ -49,7 +49,10 @@ Kai's taste was sweet. My brain was translating it that way, plotting to make me
 Nothing came to mind, as though it wouldn't even permit me to remember my family's names.\
 My husband and my daughter. They were like individual trees, large and small, that I gazed at vaguely among a forest.\
 This is Kai's, *tch*... when I entwine my tongue there, an unrefined sound I've never heard before is born.\
-“...A perverted old lady wearing a blindfold is really, really erotic.”\
+“...A perverted old lady wearing a blindfold is really, really erotic.”
+
+![Sucking](/assets/images/married-falling-v2-suck.jpg)
+
 “...The perverted old lady isn't denying it any more.”\
 There was no point making excuses, so I simply embraced the truth. The sensation of skin against skin made my whole body break out in goosebumps.\
 Just how far could I go in accepting my own shamelessness?\
