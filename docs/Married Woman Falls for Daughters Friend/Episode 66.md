@@ -78,7 +78,10 @@ Back then, I'd discovered something fatal.\
 In the course of my contact with Kai.\
 And now it was about to be brought back to the surface.\
 Which was why I shouldn't have come to see her.\
-“........................................”\
+“........................................”
+
+![Hands up](/assets/images/married-falling-v2-hands-up.jpg)
+
 I reached towards Kai, who still had both hands raised, and my vision began to sway.\
 “This is only to look for your phone.”\
 “Okaaay.”\

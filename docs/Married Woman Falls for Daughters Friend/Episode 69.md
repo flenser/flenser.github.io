@@ -42,7 +42,10 @@ Even though there was no way I should be glad.\
 I tore off a small piece and held it out, but Kai didn’t take it. Instead, she approached with her little mouth hanging open.\
 “...Again?”\
 “Ahhh.”\
-“I told you, it’s not particularly alluring.”\
+“I told you, it’s not particularly alluring.”
+
+![Feeding](/assets/images/married-falling-v2-feed.jpg)
+
 Just as I had at Christmas, I brought the food to Kai’s mouth. It wasn’t anything like what Kai might have imagined. I felt more like a parent bird delivering food to its chick.\
 After she’d finished eating, I dampened a paper napkin with a little water and wiped Kai’s hands and the area around her mouth.\
 “Perhaps you really are a mum…?”\
