@@ -8,8 +8,8 @@ title: 'Ai 25, Ren 24 - Episode 22: Without Breaking'
 ---
 ## Episode 22: Without Breaking
 
-“Big Sis, let's play the Pocky game.”
-“What brought this on all of a sudden?”
+“Big Sis, let's play the Pocky game.”\
+“What brought this on all of a sudden?”\
 “Apparently, today's Pocky Day.”
 
 Ren said this while looking up at me with an almost imploring gaze, despite being taller than I was. Actually, she already had a Pocky stick in her mouth. Well, it wasn't as though I could ever turn down one of Ren's requests, so that wasn't really a problem.
@@ -18,8 +18,8 @@ The only issue was that I didn't actually know the rules of this so-called Pocky
 
 I asked Ren, who was gazing at me like a puppy waiting for permission to move.
 
-“How do you play the Pocky game?”
-“Um... You both eat the Pocky from opposite ends, and then you kiss without letting go?”
+“How do you play the Pocky game?”\
+“Um... You both eat the Pocky from opposite ends, and then you kiss without letting go?”\
 “Oh, I see...”
 
 All I could do was nod blankly at Ren's slightly slurred explanation, delivered with the Pocky still in her mouth. The trends among young people these days were frightening.
@@ -62,12 +62,12 @@ Then I curled the corner of my mouth into a teasing smile and whispered:
 
 At my question, Ren nodded slowly, careful not to break the Pocky.
 
-“Then you kiss me.”
+“Then you kiss me.”\
 “Huh...?”
 
 A faint sound escaped Ren's lips. I could see the uncertainty in her eyes. Her cheeks turned scarlet, and with an expression that looked as though she might burst into tears at any moment, she asked in a tiny voice:
 
-“You're not going to kiss me...?”
+“You're not going to kiss me...?”\
 “I don't really know how this Pocky game works, you see. So why don't you teach me, Ren?”
 
 As I spoke, I slid the hand resting on her shoulder around the back of her neck, inviting her to come closer. But I still didn't take another bite of the Pocky.
@@ -84,7 +84,7 @@ Ren let out a little cry. Her voice was tinged with despair, and her eyes gliste
 
 Keeping my arms around her neck, I teased her:
 
-“You couldn't manage to kiss me, so I guess that makes you the loser.”
+“You couldn't manage to kiss me, so I guess that makes you the loser.”\
 “...Big Sis, you're mean.”
 
 Ren murmured, looking up at me with that almost pleading gaze despite being taller than I was. Melted chocolate from the Pocky still clung to the corner of her mouth.

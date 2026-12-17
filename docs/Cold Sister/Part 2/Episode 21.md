@@ -8,10 +8,10 @@ title: 'Tomoka 24, Rira 23 - Episode 21: Defeat'
 ---
 ## Episode 21: Coffee and Syrup
 
-“Seriously, Settsu-sensei, why don't you just move to Tokyo already? It's such a pain having to come back to Osaka every time we have a meeting.”
-“That's a pretty harsh thing to say when you're the one who moved to Tokyo of your own accord.”
-“But practically all the publishers are in Tokyo!”
-“Not my problem... Actually, now that I think about it, why did you suddenly decide you wanted to become an editor? I'd never heard Rira talk about anything like that before, so it really took me by surprise.”
+“Seriously, Settsu-sensei, why don't you just move to Tokyo already? It's such a pain having to come back to Osaka every time we have a meeting.”\
+“That's a pretty harsh thing to say when you're the one who moved to Tokyo of your own accord.”\
+“But practically all the publishers are in Tokyo!”\
+“Not my problem... Actually, now that I think about it, why did you suddenly decide you wanted to become an editor? I'd never heard Rira talk about anything like that before, so it really took me by surprise.”\
 “...Please call me Shimamoto-san while we're working.”
 
 Rira... Shimamoto-san said this as though trying to brush the question aside, tracing the rim of her coffee cup with one finger.
@@ -20,7 +20,7 @@ We were having a meeting at a café inside a shopping mall. The very same café 
 
 I'd never imagined, back when we were in high school, that our futures would turn out like this. That I'd become a novelist. That I'd come to regard the very Souji-sensei I'd once admired so much as an adversary. That I'd become close to Souji-sensei's younger sister, and that this same younger sister, Rira, would end up becoming my editor.
 
-“Still, you really did manage to become an editor rather conveniently, didn't you? Publishing is supposed to be incredibly competitive, isn't it?”
+“Still, you really did manage to become an editor rather conveniently, didn't you? Publishing is supposed to be incredibly competitive, isn't it?”\
 “Well, I suppose my big sister's existence had quite a lot to do with it. Of course, it wasn't through connections or anything. But I'd sometimes watched her during meetings, so I probably had a fairly good understanding of what the work involved.”
 
 Hearing Rira refer to her big sister stirred up all sorts of feelings inside me. Memories of the things Souji-sensei had done to Rira and Ai when we were in high school, and all the cruel things she'd said to them.
@@ -31,17 +31,17 @@ Oh, this ambivalent feeling might be useful in a novel, I thought, deploying my 
 
 Then I looked away from the fact that I'd just looked away, and casually teased Rira.
 
-“Come to think of it, it's hilarious how polite you are at work. You were so damn cheeky and informal when we first met. It's actually quite satisfying.”
-“Shut up. I've decided to keep work and personal feelings separate, and maintain a proper distinction between the two... I mean.”
-“Quite admirable, coming from someone so new to the job.”
+“Come to think of it, it's hilarious how polite you are at work. You were so damn cheeky and informal when we first met. It's actually quite satisfying.”\
+“Shut up. I've decided to keep work and personal feelings separate, and maintain a proper distinction between the two... I mean.”\
+“Quite admirable, coming from someone so new to the job.”\
 “Just you wait... I mean.”
 
 After our meetings, which happened roughly once a month, we'd usually go straight out for drinks, where we'd talk just as casually as we always had. So I might want to brace myself for at least one punch.
 
-“Besides, even if you call this work, we're barely doing anything but chatting.”
-“Isn't that because Settsu-sensei said she couldn't think of a single idea for her next novel and told me to talk about whatever came to mind?”
-“Oh, right. I did say that.”
-“Honestly. You're always like this, leaving everything until the very last minute before the deadline. It's frustrating not being able to chase you up in person, which is another reason I'd like you to move to Tokyo.”
+“Besides, even if you call this work, we're barely doing anything but chatting.”\
+“Isn't that because Settsu-sensei said she couldn't think of a single idea for her next novel and told me to talk about whatever came to mind?”\
+“Oh, right. I did say that.”\
+“Honestly. You're always like this, leaving everything until the very last minute before the deadline. It's frustrating not being able to chase you up in person, which is another reason I'd like you to move to Tokyo.”\
 “Oh, we're back to that, are we? But isn't it nice? You get to go home once a month as part of your meetings. Your parents... and Souji-sensei too, must be happy to see you.”
 
 At my words, Rira shook her head with an exasperated expression.
@@ -72,20 +72,20 @@ Her shameless attitude put me at ease, and a warm feeling spread through me. Onl
 
 Deliberately making light of the circumstances that had brought us together, I teased her.
 
-“Unfortunately, unlike Souji-sensei, I don't use the deep, private feelings of people I know as raw material for my novels.”
+“Unfortunately, unlike Souji-sensei, I don't use the deep, private feelings of people I know as raw material for my novels.”\
 “Hey! If you don't use it as material, all my ridiculously oversized emotional attachment theatrics will have been for nothing!”
 
 I couldn't help smiling at the way she pouted.
 
 Then Rira began speaking again, tracing the rim of her coffee cup as she did so.
 
-“Since you insist on doing nothing but chatting every time, and stubbornly refuse to squeeze ideas out of me despite your strange sense of integrity, I have a proposal for you, Settsu-sensei.”
-“What? Where did that come from?”
+“Since you insist on doing nothing but chatting every time, and stubbornly refuse to squeeze ideas out of me despite your strange sense of integrity, I have a proposal for you, Settsu-sensei.”\
+“What? Where did that come from?”\
 “How can you be a novelist and still be so dense...? Why don't we make your next novel about two people living together? Your adorable editor will help you come up with ideas for a cohabitation BL story, so please move to Tokyo.”
 
 Rira said this in a rather desperate tone, despite still using polite language. But her cheeks were faintly flushed.
 
-“Weren't you the one who said you wouldn't mix personal feelings with work?”
+“Weren't you the one who said you wouldn't mix personal feelings with work?”\
 “That's why I'm telling you to give me both your professional and personal lives.”
 
 Her usual brazen manner hadn't changed, but those words were enough to make my own cheeks feel as though they were starting to burn.
