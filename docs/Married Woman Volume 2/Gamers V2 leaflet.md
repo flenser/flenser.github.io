@@ -2,7 +2,6 @@
 layout: episode-flat
 nav_order: 11
 parent: "A Story About a Happily Married Woman Who Falls Completely For Her Daughter's Friend Volume Two"
-parent: Volume 2
 sequence: 11
 title: "Gamers Exclusive Leaflet: What If Yuki-san Wore a Middle School Girl's Uniform?"
 ---
