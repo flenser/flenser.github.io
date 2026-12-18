@@ -4,7 +4,7 @@ layout: episode
 nav_order: 131
 parent: 'Part 2: Sweet Sister'
 sequence: 131
-title: 'Tomoka 24, Rira 23 - Episode 21: Defeat'
+title: 'Tomoka 24, Rira 23 - Episode 21: Coffee and Syrup'
 ---
 ## Episode 21: Coffee and Syrup
 
