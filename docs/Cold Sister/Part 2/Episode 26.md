@@ -8,8 +8,6 @@ title: 'Ito 45, Ren 18 - Episode 26: The Ties That Bind - POV mom'
 ---
 ## Episode 26: The Ties That Bind - POV mom
 
-Ito 45, Ren 18
-
 It was still early spring, but the water running from the tap was cold, stinging against my cracked skin. As I washed the dishes for two, I found myself thinking that, from tomorrow onwards, my hands would spend just a little less time exposed to running water. The years passed like flowing water, and the shape of our lives changed with them.
 
 I'd heard it said somewhere that family were the strangers closest to us. The distance between Ren and me was exactly as that saying described. Naturally, I loved Ren dearly, as my daughter. But I couldn't recall ever feeling that sort of affection coming from her. To be precise, I think she had shown me a little of it when she was still very small. But after my divorce, there was little time for us to be together. I worked desperately hard to protect our life as a family, and by the time I'd finally gained enough breathing room to keep an eye on the two girls, the person Ren was now had already taken shape. Calm and detached, with as little emotional fluctuation as the surface of still water, always composed.
