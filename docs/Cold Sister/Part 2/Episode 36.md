@@ -88,12 +88,12 @@ It was true. Her voice was a little raspier than usual, slightly hoarse. Most li
 
 But that didn't change how much I wanted every part of her.
 
-“It's all right. Let me hear it.”
+“It's all right. Let me hear it.”\
 “No… It doesn't sound cute…”
 
 Ren shook her head, her body trembling with pleasure, and shut her mouth again. I was growing impatient, so I forced it open with two fingers and slipped them into her warm, moist mouth.
 
-“Ah… ngh…”
+“Ah… ngh…”\
 “That's what naughty girls get for misbehaving.”
 
 It was the same stock phrase I'd used to tease Ren ever since we were students.

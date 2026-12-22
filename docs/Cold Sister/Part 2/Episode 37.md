@@ -34,18 +34,18 @@ Big Sis wraps her arms around me as if to embrace that very anxiety, tucking my 
 
 I slip out of her arms, looking up at her, a reversal of our usual dynamic, and throw out a word of yearning.
 
-"Is it... over already?"
+"Is it... over already?"\
 "...Yes. You have practice tomorrow, and we haven't had any days off lately. I thought you needed proper rest."
 
 Big Sis speaks in a reprimanding tone as she gently strokes my hair.
 
-"Just one more time. Please."
+"Just one more time. Please."\
 "...No."
 
 Deep within the curve of her gentle smile, her eyes glint with a sharp light. Sensing this, I press my face closer and whisper.
 
-"You can hurt me."
-"...That is exactly why I wanted to finish today."
+"You can hurt me."\
+"...That is exactly why I wanted to finish today."\
 "Big Sis, do you not want to?"
 
 As I tilt my head, her eyes flash again, and her serene smile vanishes, replaced by a piercing, stern gaze. That sight makes a shiver run down my spine all over again.
