@@ -18,7 +18,7 @@ Her declaration was delivered in such a matter-of-fact tone that the area beside
 
 Cutting through the commotion, the captain continued without hesitation, her expression bright and cheerful.
 
-“And once I step down, I’d like Kawai Ren to take over as the next captain.”
+“And once I step down, I’d like Kawai Ren to take over as the next captain.”\
 “…Huh?”
 
 Ren, who had been standing there looking as though none of this had anything to do with her, let out a small voice of surprise.
@@ -27,7 +27,7 @@ Ren, who had been standing there looking as though none of this had anything to 
 
 It was unusual to see Ren looking so openly dejected. Well, whether it was obvious or not, I was the one bearing the full weight of her despondency, since she'd sunk herself right into me.
 
-“Ren-saaaan, I don't mind you clinging to me, but it's a little difficult to clean when you're being quite this clingy…”
+“Ren-saaaan, I don't mind you clinging to me, but it's a little difficult to clean when you're being quite this clingy…”\
 “…Big Sis.”
 
 Ren murmured weakly, rubbing her face against the nape of my neck.
@@ -48,9 +48,9 @@ Well, the reason for her dejection was fairly obvious. I voiced what I suspected
 
 Ren nodded, her face still buried against my neck.
 
-“Yeah. I don't want to be captain…”
-“Why not?”
-“Because if I become captain, I won't be able to cling to you, Big Sis…”
+“Yeah. I don't want to be captain…”\
+“Why not?”\
+“Because if I become captain, I won't be able to cling to you, Big Sis…”\
 “…You won't?”
 
 I hadn't known that. Then again, even before the prospect of becoming captain had come up, Ren had never paid much attention to other people's eyes when she clung to me. Somehow, her exceptional ability, her looks, and that slightly airheaded but impossible-to-dislike personality of hers had always allowed her to get away with it…
@@ -61,9 +61,9 @@ I wondered whether anything would really change in how everyone treated us just 
 
 After praising the former captain at length, Ren muttered something under her breath that sounded suspiciously like a curse. I couldn't quite make it out, but it was clear that she genuinely respected the previous captain. And precisely because she held her in such high regard, she felt the weight of taking on that responsibility herself.
 
-“It's true. The captain really was amazing.”
-“Yeah… So I thought that if I became captain, I wouldn't be able to cling to you any more. I mean, it would make things awkward for everyone if the captain were holding hands with her manager between practice sessions, getting her head patted, and being all clingy…”
-“…People only turn a blind eye because they're kind. It's not as though that sort of behaviour is particularly commendable even if you're not the captain.”
+“It's true. The captain really was amazing.”\
+“Yeah… So I thought that if I became captain, I wouldn't be able to cling to you any more. I mean, it would make things awkward for everyone if the captain were holding hands with her manager between practice sessions, getting her head patted, and being all clingy…”\
+“…People only turn a blind eye because they're kind. It's not as though that sort of behaviour is particularly commendable even if you're not the captain.”\
 “Really?”
 
 Ren tilted her head, looking genuinely astonished. Her kitten-like eyes blinked at me.
@@ -82,14 +82,14 @@ I couldn't help thinking how amazing it was that someone as adorable as her coul
 
 That simple thought slipped out of my mouth.
 
-“I'd like to see you as captain, Ren.”
+“I'd like to see you as captain, Ren.”\
 “Huh?”
 
 In an instant, Ren's head shot up with tremendous force.
 
 Then, moving with such speed that it was hard to believe she'd been so miserable just moments ago, she brought her face close to mine.
 
-“Big Sis, you want to see me being captain?”
+“Big Sis, you want to see me being captain?”\
 “Y-Yeah. I know you'd be a different sort of captain from the previous one, but I think it would be really cool to see you leading the team through your play, quietly setting an example on the court.”
 
 The moment I said that…
@@ -98,7 +98,7 @@ The moment I said that…
 
 Ren suddenly sprang back to life. The weight she'd been resting against me vanished in an instant.
 
-“What brought on such a sudden change of heart?”
+“What brought on such a sudden change of heart?”\
 “Because I want you to love me even more, Big Sis. If I can make you think I'm cool, then I'll do my best.”
 
 With that, Ren gave an enthusiastic little snort, puffing out her chest with determination.

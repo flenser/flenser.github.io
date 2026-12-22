@@ -32,9 +32,9 @@ The thought reignited the fire in my body, which was still trembling after havin
 
 She said that, placing her phone beside the bed and smiling gently. Her soft voice and tender smile made my heart beat even faster.
 
-“Mm...”
-“You fell asleep so suddenly. You were like a phone whose battery had run out.”
-“That's because you wouldn't stop, Big Sis...”
+“Mm...”\
+“You fell asleep so suddenly. You were like a phone whose battery had run out.”\
+“That's because you wouldn't stop, Big Sis...”\
 “Sorry. You were so cute, I couldn't help myself. You did so well, letting yourself feel so much pleasure.”
 
 With that, she gently stroked my head, praising me.

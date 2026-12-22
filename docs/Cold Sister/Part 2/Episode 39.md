@@ -12,7 +12,7 @@ title: 'Ai 30, Ren 29 - Episode 39: Uniforms - POV split'
 
 While sorting through some clothes, I made a discovery that struck a profound chord of nostalgia. Ren, who had been clinging to me as naturally as ever, let out a small gasp in response.
 
-"How nostalgic."
+"How nostalgic."\
 "It truly is."
 
 What I had found were our high school uniforms, carefully preserved under their covers. Simply looking at their silhouette evoked a swell of nostalgia.
@@ -51,7 +51,7 @@ Of course, it's why I fell in love with her. For if she were to become as radian
 
 Ren tilted her head, completely unaware of my internal state. It was a gesture that had remained unchanged since she began seeking my favor in high school. While it was quite sophisticated and refined, it still possessed that youthful, innocent beauty, and not a bit of it had changed.
 
-"It's because it suits you so well, I'm surprised. You turn thirty next year, right?"
+"It's because it suits you so well, I'm surprised. You turn thirty next year, right?"\
 "That's true... but I've become an adult too."
 
 She said this as she leaned in to nestle against me. I felt as though I were falling for her again. Because I cannot refuse her affection, I would lean down and stroke her hair.
