@@ -98,7 +98,7 @@ Perhaps it was because the sun had been rising when I'd met her. The light refle
 I always meant to put on my sunglasses, and always forgot as I drove along.\
 “Getting old, I suppose,” I muttered in self-mockery, squinting as I went on my way.\
 Why had what that woman had done been coming to mind so often lately, when it had absolutely nothing to do with me?\
-Yes, nothing whatsoever. I wasn't a teacher. I wasn't having an affair. I hadn't stopped being Amemiya.\
+Yes, nothing whatsoever. I wasn't a teacher. I wasn't having an affair. I hadn't stopped being Amamiya.\
 And the person I was about to meet wasn't a high-school girl, either.\
 From the car park to the lobby and on to the lift, I naturally fell into a brisk walk. The urge to minimise the time I spent in anyone's sight had gradually worked its way into my movements.\
 By now, the people at reception greeted me like a familiar face, and I bowed back. Just what did those people imagine I was doing here?\
