@@ -9,6 +9,7 @@ nav_order: 0
 
 - [A Closet Romance](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/A.Closet.Romance.epub)
 - [A Story About a Happily Married Woman Who Falls Completely For Her Daughter's Friend Volume One](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/A.Story.About.a.Happily.Married.Woman.Who.Falls.Completely.For.Her.Daughter.s.Friend.Volume.One.epub)
+- [A Story About a Happily Married Woman Who Falls Completely For Her Daughter's Friend Volume Two](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/A.Story.About.a.Happily.Married.Woman.Who.Falls.Completely.For.Her.Daughter.s.Friend.Volume.Two.epub)
 - [A Yuri About Being Asked "Hey, Aren't You Gonna Do Anything?" by an Older Colleague](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/A.Yuri.About.Being.Asked.Hey.Aren.t.You.Gonna.Do.Anything.by.an.Older.Colleague.epub)
 - [A Yuri Story About an Elite Female CEO Who Picked Up a Younger Woman in an Alley and Is Utterly Spoiled Until She Sinks](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/A.Yuri.Story.About.an.Elite.Female.CEO.Who.Picked.Up.a.Younger.Woman.in.an.Alley.and.Is.Utterly.Spoiled.Until.She.Sinks.epub)
 - [antiqua - Amber-Colored Game of Love](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/Antiqua.Amber-Colored.Game.of.Love.epub)
@@ -18,6 +19,7 @@ nav_order: 0
 - [Good Night, Sleeping Beauty](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/Good.Night.Sleeping.Beauty.epub)
 - [How about afternoon tea?](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/How.About.Some.Afternoon.Tea.Epub)
 - [I Stopped Being Possessive, and Then She Fell Apart](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/I.Stopped.Being.Possessive.and.Then.She.Fell.Apart.epub)
+- [I Think I've Fallen for My Friend's Little Sister... Now What Do I Do?](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/I.Think.I.ve.Fallen.for.My.Friend.s.Little.Sister.Now.What.Do.I.Do.epub)
 - [I Was Kissed by the Junior I Hate](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/I.Was.Kissed.by.the.Junior.I.Hate.Epub)
 - [If you kiss me, I'll tell you](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/If.You.Kiss.Me.I.ll.Tell.You.Epub)
 - [Love Grows in the Classroom After School](https://github.com/flenser/flenser.github.io/releases/download/v1.0.1/Love.Grows.in.the.Classroom.Epub)
