@@ -4,7 +4,7 @@ layout: episode
 nav_order: 156
 parent: 'Part 2: Sweet Sister'
 sequence: 156
-title: 'Ai 25, Ren 24 - Episode 46: Reading - POV Ren'
+title: 'Ai 25, Ren 24 - Episode 46: Reading'
 ---
 ## Episode 46: Reading
 
